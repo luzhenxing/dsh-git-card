@@ -19,11 +19,9 @@ See the Git status of your current workspace right inside a DeepSeek Harness (DS
 - **Edge cases** — detached HEAD, an unborn branch, and linked worktrees are supported. Each file bucket lists up to 80 entries and marks the list when output is truncated.
 - **Chinese and English UI**, plus reduced-motion support. Badges, sidebar rows, and the open popover refresh on an interval or when the page regains focus; polling pauses while the page is hidden.
 
-![Git status badge in the composer](assets/screenshots/composer-badge.png)
+![DSH conversation UI: the Git status badge in the composer and its open status detail popover](assets/screenshots/session-overview.png)
 
-![Git status detail popover](assets/screenshots/status-popover.png)
-
-> Screenshots show the real status surfaces from a running DSH session; the sample repository is `town`.
+> Screenshot from a running DSH conversation: the badge in the bottom composer toolbar shows the current branch and change count, with the status detail popover open above it; the sample repository is `town`.
 
 ## Installation
 

@@ -19,11 +19,9 @@
 - **边界情况**：支持 detached HEAD、尚无提交的新分支和 linked worktree；每个文件分区最多展示 80 项，超出时在界面标注。
 - **中英文界面**与「减少动态效果」偏好适配；主徽章、侧栏和详情弹层都会随页面聚焦或定时刷新，隐藏页面时暂停轮询。
 
-![输入框中的 Git 状态徽章](assets/screenshots/composer-badge.png)
+![DSH 对话界面：输入框中的 Git 状态徽章与展开的 Git 状态详情弹层](assets/screenshots/session-overview.png)
 
-![Git 状态详情弹层](assets/screenshots/status-popover.png)
-
-> 截图为实际运行界面中的状态区域，示例仓库为 `town`。
+> 截图来自实际运行的 DSH 对话界面：下方输入框中的徽章显示当前分支和改动数，上方为展开的详情弹层；示例仓库为 `town`。
 
 ## 安装
 
