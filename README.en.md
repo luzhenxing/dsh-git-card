@@ -27,7 +27,7 @@ See the Git status of your current workspace right inside a DeepSeek Harness (DS
 
 This release targets **DSH `^0.3.0-rc.5`**, declared in `engines.dsh`. It has no third-party runtime dependencies and needs a working `git` executable on `PATH`.
 
-### From npm (once published)
+### From npm
 
 Install `dsh-git-card` in DSH's plugin manager, or run:
 
@@ -38,7 +38,7 @@ dsh plugin add dsh-git-card
 If the package was just published and a directory has not picked it up yet, pin the version:
 
 ```powershell
-dsh plugin add dsh-git-card@1.0.1
+dsh plugin add dsh-git-card@1.0.2
 ```
 
 If the desktop UI does not update immediately after enabling the plugin, press `F5`. Open a session whose workspace is inside a Git repository; the badge should appear in the composer and on the session row.
@@ -67,7 +67,7 @@ Install this directory as a local bundle in DSH's plugin manager, enable it, and
 
 - Service and route tests use temporary real Git repositories to cover branches, Unicode and spaced paths, renames, staged / unstaged / untracked buckets, merge conflicts, stashes, detached HEAD, ahead/behind/upstream-gone state, and linked worktrees.
 - Client tests cover registration and cleanup of all four slots, keeping the popover open when the pointer enters it, cancelling a pending close on quick re-entry, and first-frame popover anchoring.
-- The UI was exercised in the real DSH `0.3.0-rc.5` desktop app on Windows with the dark theme: composer badge, sidebar status, popover, hover and pin, `Esc`, and manual refresh (before the package was renamed to `dsh-git-card`). After the rename, the real 1.0.1 tarball produced by `npm pack` was installed in an isolated directory: all 18 files matched the source hashes, the server entry imported, status parsing passed, and the client passed its syntax check. Installation from the public npm registry has not been verified yet because the package is not published.
+- The UI was exercised in the real DSH `0.3.0-rc.5` desktop app on Windows with the dark theme: composer badge, sidebar status, popover, hover and pin, `Esc`, and manual refresh. The public npm release `1.0.1` was also installed in an isolated directory and verified: the server entry imported, status parsing passed, and the client passed its syntax check. `1.0.2` is a documentation and screenshot refresh of the same plugin code.
 - Not separately verified: light-theme visual polish, other operating systems, or other DSH releases. Future DSH changes to client slots or web routes may require an update.
 
 ## Development

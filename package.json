@@ -1,6 +1,6 @@
 {
   "name": "dsh-git-card",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Show the Git branch, working tree changes, recent commits and stashes in DSH conversations and the session list.",
   "license": "MIT",
   "author": "LuZhenXing",
