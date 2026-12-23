@@ -76,6 +76,9 @@ test('dsh-git-card core reads real Git repositories safely', async (t) => {
     await t.test('non-repository and missing directory are structured, not errors', async () => {
       const plain = join(BASE, 'plain-dir');
       await mkdir(plain, { recursive: true });
+      // The plugin itself is a Git repository after publishing, so stop Git's
+      // parent discovery with an intentionally broken worktree pointer.
+      await write(plain, '.git', 'gitdir: ./missing-git-dir\n');
       assert.deepEqual(await collectGitStatus(plain), { ok: true, repo: false, reason: 'not-a-repository' });
       assert.deepEqual(await collectGitStatus(join(BASE, 'does-not-exist')), { ok: true, repo: false, reason: 'directory-unavailable' });
       const missing = await collectGitStatus('');
