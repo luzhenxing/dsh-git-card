@@ -1,6 +1,6 @@
 # dsh-git-card
 
-See the Git status of your current workspace right inside a DeepSeek Harness (DSH) conversation. It is a modern rewrite of the former `dsh-git-badge`, built for the current DSH Web client and Cordis plugin APIs.
+See the Git status of your current workspace right inside a DeepSeek Harness (DSH) conversation, built for the current DSH Web client and Cordis plugin APIs.
 
 [中文](./README.md) · [MIT License](./LICENSE)
 

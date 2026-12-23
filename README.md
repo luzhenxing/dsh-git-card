@@ -1,6 +1,6 @@
 # dsh-git-card
 
-在 DeepSeek Harness（DSH）的对话窗口里，随手查看当前工作区仓库的 Git 状态。它是旧 `dsh-git-badge` 的现代重写版，面向当前 DSH 的 Web 客户端和 Cordis 插件接口。
+在 DeepSeek Harness（DSH）的对话窗口里，随手查看当前工作区仓库的 Git 状态，面向当前 DSH 的 Web 客户端和 Cordis 插件接口。
 
 [English](./README.en.md) · [MIT License](./LICENSE)
 
