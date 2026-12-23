@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Git Status",
+    "description": "Shows the Git branch, uncommitted changes, ahead/behind state and in-progress merge or rebase for the session's repository in the composer and session list. Hover over the badge to view staged, unstaged, untracked and conflicted files, recent commits and stashes; click to pin and press Esc to close. Appears only when the session workspace is inside a Git repository. Runs local read-only Git queries and never fetches, pulls, pushes or writes to the workspace.",
+    "detail": "docs/DETAIL.md"
+  }
+}

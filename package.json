@@ -1,0 +1,63 @@
+{
+  "name": "dsh-git-card",
+  "version": "1.0.1",
+  "description": "Show the Git branch, working tree changes, recent commits and stashes in DSH conversations and the session list.",
+  "license": "MIT",
+  "author": "LuZhenXing",
+  "homepage": "https://github.com/luzhenxing/dsh-git-card#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/luzhenxing/dsh-git-card.git"
+  },
+  "bugs": {
+    "url": "https://github.com/luzhenxing/dsh-git-card/issues"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "git",
+    "git-status"
+  ],
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "git-core.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "assets/icon-180.png",
+    "assets/preview.svg",
+    "assets/screenshots",
+    "screenshots.json",
+    "icon.svg",
+    "README.md",
+    "README.en.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/git-status.test.mjs"
+  },
+  "engines": {
+    "dsh": "^0.3.0-rc.5"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  }
+}

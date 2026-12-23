@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="640" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#091224"/>
+      <stop offset="1" stop-color="#162743"/>
+    </linearGradient>
+    <radialGradient id="glowCyan" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity="0.24"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowBlue" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#658EFF" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#658EFF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowWarm" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#F59E0B" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#F59E0B" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="tile" x1="58" y1="78" x2="202" y2="222" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#223A66"/>
+      <stop offset="1" stop-color="#0D1830"/>
+    </linearGradient>
+    <linearGradient id="branch" x1="104" y1="100" x2="158" y2="192" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#9BD4FF"/>
+      <stop offset="1" stop-color="#658EFF"/>
+    </linearGradient>
+    <linearGradient id="card" x1="246" y1="64" x2="584" y2="236" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.035"/>
+    </linearGradient>
+    <clipPath id="frame">
+      <rect width="640" height="300" rx="28"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="640" height="300" fill="url(#bg)"/>
+    <circle cx="92" cy="44" r="176" fill="url(#glowCyan)"/>
+    <circle cx="556" cy="256" r="188" fill="url(#glowWarm)"/>
+    <circle cx="590" cy="42" r="150" fill="url(#glowBlue)"/>
+
+    <g opacity="0.4" fill="#FFFFFF">
+      <circle cx="34" cy="36" r="1.4"/><circle cx="74" cy="36" r="1.4"/><circle cx="114" cy="36" r="1.4"/><circle cx="154" cy="36" r="1.4"/><circle cx="194" cy="36" r="1.4"/><circle cx="234" cy="36" r="1.4"/><circle cx="274" cy="36" r="1.4"/><circle cx="314" cy="36" r="1.4"/><circle cx="354" cy="36" r="1.4"/><circle cx="394" cy="36" r="1.4"/><circle cx="434" cy="36" r="1.4"/><circle cx="474" cy="36" r="1.4"/><circle cx="514" cy="36" r="1.4"/><circle cx="554" cy="36" r="1.4"/><circle cx="594" cy="36" r="1.4"/>
+      <circle cx="34" cy="268" r="1.4"/><circle cx="74" cy="268" r="1.4"/><circle cx="114" cy="268" r="1.4"/><circle cx="154" cy="268" r="1.4"/><circle cx="194" cy="268" r="1.4"/><circle cx="234" cy="268" r="1.4"/><circle cx="274" cy="268" r="1.4"/><circle cx="314" cy="268" r="1.4"/><circle cx="354" cy="268" r="1.4"/><circle cx="394" cy="268" r="1.4"/><circle cx="434" cy="268" r="1.4"/><circle cx="474" cy="268" r="1.4"/><circle cx="514" cy="268" r="1.4"/><circle cx="554" cy="268" r="1.4"/><circle cx="594" cy="268" r="1.4"/>
+    </g>
+
+    <!-- Brand tile: a luminous Git branch on deep navy -->
+    <rect x="58" y="86" width="144" height="144" rx="34" fill="#020617" opacity="0.38"/>
+    <rect x="58" y="78" width="144" height="144" rx="34" fill="url(#tile)"/>
+    <rect x="59" y="79" width="142" height="142" rx="33" fill="none" stroke="#A8C7FF" stroke-opacity="0.32" stroke-width="2"/>
+    <path d="M104 186 V106" fill="none" stroke="#E8F2FF" stroke-width="9" stroke-linecap="round"/>
+    <path d="M104 160 C128 160 156 150 156 126 V110" fill="none" stroke="url(#branch)" stroke-width="9" stroke-linecap="round"/>
+    <circle cx="104" cy="101" r="14" fill="#F6FAFF"/>
+    <circle cx="156" cy="105" r="14" fill="#B9DDFF"/>
+    <circle cx="104" cy="190" r="14" fill="#7EA8FF"/>
+    <circle cx="104" cy="101" r="7" fill="#D5E6FF"/>
+    <circle cx="156" cy="105" r="7" fill="#7DB8FF"/>
+    <circle cx="104" cy="190" r="7" fill="#4F7FFF"/>
+    <circle cx="176" cy="92" r="7" fill="#F59E0B" stroke="#0D1830" stroke-width="3"/>
+
+    <!-- Connector to the status card -->
+    <path d="M207 150 H241" fill="none" stroke="#7DD3FC" stroke-opacity="0.58" stroke-width="3.5" stroke-linecap="round" stroke-dasharray="2 9"/>
+
+    <!-- Abstract status card, deliberately wordless so it works in every locale -->
+    <rect x="246" y="64" width="338" height="172" rx="24" fill="url(#card)" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1.5"/>
+    <circle cx="280" cy="102" r="6.5" fill="#34D399"/>
+    <rect x="299" y="90" width="124" height="17" rx="8.5" fill="#E8F1FF" fill-opacity="0.92"/>
+    <rect x="299" y="115" width="68" height="8" rx="4" fill="#9DB2CF" fill-opacity="0.55"/>
+
+    <rect x="484" y="86" width="72" height="34" rx="17" fill="#34D399" fill-opacity="0.12" stroke="#34D399" stroke-opacity="0.34" stroke-width="1.5"/>
+    <path d="M498 104 l8 8 l15 -18" fill="none" stroke="#74E8BD" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <line x1="272" y1="140" x2="554" y2="140" stroke="#FFFFFF" stroke-opacity="0.09" stroke-width="1.5"/>
+
+    <!-- Four status buckets: staged, unstaged, untracked, conflict -->
+    <rect x="272" y="154" width="64" height="58" rx="12" fill="#34D399" fill-opacity="0.12" stroke="#34D399" stroke-opacity="0.24" stroke-width="1.2"/>
+    <circle cx="285" cy="169" r="4" fill="#34D399"/>
+    <rect x="295" y="165" width="25" height="7" rx="3.5" fill="#D7F8EA" fill-opacity="0.58"/>
+    <rect x="283" y="185" width="19" height="14" rx="4" fill="#ECFDF5" fill-opacity="0.88"/>
+
+    <rect x="344" y="154" width="64" height="58" rx="12" fill="#F59E0B" fill-opacity="0.12" stroke="#F59E0B" stroke-opacity="0.24" stroke-width="1.2"/>
+    <circle cx="357" cy="169" r="4" fill="#F59E0B"/>
+    <rect x="367" y="165" width="25" height="7" rx="3.5" fill="#FDE9BD" fill-opacity="0.58"/>
+    <rect x="355" y="185" width="19" height="14" rx="4" fill="#FFF8E6" fill-opacity="0.88"/>
+
+    <rect x="416" y="154" width="64" height="58" rx="12" fill="#94A3B8" fill-opacity="0.12" stroke="#94A3B8" stroke-opacity="0.26" stroke-width="1.2"/>
+    <circle cx="429" cy="169" r="4" fill="#CBD5E1"/>
+    <rect x="439" y="165" width="25" height="7" rx="3.5" fill="#DDE6F2" fill-opacity="0.55"/>
+    <rect x="427" y="185" width="19" height="14" rx="4" fill="#F1F5F9" fill-opacity="0.86"/>
+
+    <rect x="488" y="154" width="64" height="58" rx="12" fill="#F87171" fill-opacity="0.12" stroke="#F87171" stroke-opacity="0.24" stroke-width="1.2"/>
+    <circle cx="501" cy="169" r="4" fill="#F87171"/>
+    <rect x="511" y="165" width="25" height="7" rx="3.5" fill="#FDE0E0" fill-opacity="0.56"/>
+    <rect x="499" y="185" width="19" height="14" rx="4" fill="#FFF1F1" fill-opacity="0.86"/>
+
+    <!-- Floating accents echo the live status indicator -->
+    <circle cx="588" cy="70" r="7" fill="#F59E0B" opacity="0.95"/>
+    <circle cx="608" cy="90" r="3.5" fill="#7DD3FC" opacity="0.8"/>
+  </g>
+</svg>
