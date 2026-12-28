@@ -1,6 +1,6 @@
 {
   "name": "dsh-git-card",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Show the Git branch, working tree changes, recent commits and stashes in DSH conversations and the session list.",
   "license": "MIT",
   "author": "LuZhenXing",
@@ -46,7 +46,7 @@
     "test": "node --test test/git-status.test.mjs"
   },
   "engines": {
-    "dsh": "^0.3.0-rc.5"
+    "dsh": "^0.4.0-rc.1"
   },
   "dsh": {
     "bundle": {
